@@ -1,0 +1,12 @@
+{"question": "How does a Raft cluster randomize its election timeout, and why does that matter?", "expected_source": "raft-consensus.md"}
+{"question": "What has to happen before a Raft leader considers a log entry committed?", "expected_source": "raft-consensus.md"}
+{"question": "What stops a node with a stale log from becoming a Raft leader?", "expected_source": "raft-consensus.md"}
+{"question": "Why does Raft use snapshots instead of letting the log grow forever?", "expected_source": "raft-consensus.md"}
+{"question": "How does Kafka decide which partition a record without an explicit partition goes to?", "expected_source": "kafka-pipeline.md"}
+{"question": "What does a Kafka consumer use an offset for?", "expected_source": "kafka-pipeline.md"}
+{"question": "What happens to a Kafka partition's traffic if its leader broker crashes?", "expected_source": "kafka-pipeline.md"}
+{"question": "Does Kafka delete a record as soon as a consumer reads it?", "expected_source": "kafka-pipeline.md"}
+{"question": "Why is cosine similarity a common choice for comparing text embeddings?", "expected_source": "vector-search.md"}
+{"question": "When can an approximate nearest neighbor index end up worse than an exact search?", "expected_source": "vector-search.md"}
+{"question": "Why do RAG pipelines split documents into overlapping chunks before embedding them?", "expected_source": "vector-search.md"}
+{"question": "What does retrieval-augmented generation actually ground a language model's answer in?", "expected_source": "vector-search.md"}
