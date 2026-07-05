@@ -13,6 +13,8 @@ Given a folder of `.txt`/`.md`/`.pdf` files, it chunks them, embeds the
 chunks, stores the vectors, and answers questions grounded in whatever it
 retrieves - either through a Python API or a small FastAPI service.
 
+![demo](docs/demo.gif)
+
 ## Why it's built this way
 
 **Two vector store backends behind one interface.** My resume lists both
